@@ -1,0 +1,12 @@
+# Neo4j data (non versionare il database)
+neo4j-data/
+
+# Plugin JAR (scaricabili da GitHub releases o via NEO4JLABS_PLUGINS)
+plugins/*.jar
+
+# IDE
+.idea/
+*.iml
+
+# OS
+.DS_Store
